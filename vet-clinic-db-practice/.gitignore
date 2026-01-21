@@ -1,0 +1,22 @@
+# .gitignore para projeto SQL
+# .gitignore para projeto SQL
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Logs do banco
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Backups
+*.bak
+*.backup
+
+# IDE/Editor
+.vscode/
+.idea/
